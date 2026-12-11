@@ -57,4 +57,5 @@ LA28, “Venues,” LA28. 2026. Available: https://la28.org/en/games-plan/venues
 ## Acknowledgements
 Author: Kelly Loo\
 Instructor: Carmen Galaz García\
-Teaching Assistant: Fatiq Nadeem
+Teaching Assistant: Fatiq Nadeem\
+Course: EDS 220 - Working with Environmental Datasets
